@@ -15,4 +15,8 @@
 
 ---
 
-[⬅️ back to overview](overview) | [➡️ go to ui/ux overview](ui-ux-overview)
+<p align="center">
+   <a href="overview">⬅️ go to overview</a> |
+   <a href="ui-ux-overview">➡️ go to ui/ux overview</a><br>
+   <a href="home">🏠 home</a>
+</p>
