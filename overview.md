@@ -9,4 +9,7 @@ the app supports text and media attachments, as well as customizable post parame
 
 ---
 
-[➡️ go to **planned feature list**](planned-feature-list)
+<p align="center">
+   <a href="planned-feature-list">➡️ go to planned feature list</a><br>
+   <a href="home">🏠 home</a>
+</p>
