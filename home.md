@@ -1,4 +1,4 @@
-Welcome to the OmniPost documentation!
+welcome to the OmniPost documentation!
 
 **sections:**
 - [overview](overview)
