@@ -12,7 +12,7 @@
 | **security improvements** | implement token encryption and safe API key storage | ❌ |
 | **analytics module** | add simple post-performance tracking | ❌ |
 | **mobile optimization** | responsive layout for tablets and phones | ✅ |
-| deployment (github pages + vps) | production deploy: static ui on github pages, django backend on vps | ❌ |
+| deployment (github pages + vps) | production deploy on Heroku | ✅ |
 
 
 ---
