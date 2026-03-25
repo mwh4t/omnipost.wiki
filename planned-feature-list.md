@@ -9,8 +9,7 @@
 | **post scheduling system** | enable content scheduling via background tasks | ✅ |
 | **frontend integration** | connect backend with the user interface | ✅ |
 | **logging & monitoring** | display logs of posts, API response tracking | ✅ |
-| **security improvements** | implement token encryption and safe API key storage | ❌ |
-| **analytics module** | add simple post-performance tracking | ❌ |
+| **security improvements** | implement token encryption and safe API key storage | ✅ |
 | **mobile optimization** | responsive layout for tablets and phones | ✅ |
 | deployment (github pages + vps) | production deploy on Heroku | ✅ |
 
