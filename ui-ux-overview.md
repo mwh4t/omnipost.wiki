@@ -1,12 +1,12 @@
 ## interface screenshots
 
 ### 1. main dashboard
-<img width="1420" height="897" alt="main dashboard" src="https://github.com/user-attachments/assets/8a385e83-91fd-479b-a4c6-1b5072677ecd" />
+<img width="1582" height="952" alt="1" src="https://github.com/user-attachments/assets/b942a07a-24d3-443b-8524-8e4d246495ef" />
 
 **main application page** with post editor:
 - text editor with formatting (bold, italic, mono, strikethrough, underline)
-- file attachment button ("attach file")
-- image upload (uploaded image icon visible on the right)
+- file attachment button
+- image upload
 - central "publish" button for posting
 - "recent posts" section to display publication history
 - minimalist black and white design
@@ -14,19 +14,17 @@
 ---
 
 ### 2. schedule publication modal
-<img width="1420" height="897" alt="schedule publication" src="https://github.com/user-attachments/assets/e841be6c-7858-41ac-9815-271b0ebd6d31" />
+<img width="1582" height="952" alt="2" src="https://github.com/user-attachments/assets/d01a3e37-cbb0-4a17-b96a-dd14c9a97fa2" />
 
 **publication scheduling modal window**:
 - publication date selection (date: mm/dd/yyyy)
 - time selection (time: hh:mm pm)
-- time validation with warning "chosen time is in the past"
 - two options: "publish now" for immediate posting or "schedule" for delayed posting
-- connected platforms visible: vkontakte and telegram
 
 ---
 
 ### 3. user profile menu
-<img width="1420" height="897" alt="user profile" src="https://github.com/user-attachments/assets/b616e1e1-6174-4dd0-925d-ec54a19b0411" />
+<img width="1582" height="952" alt="3" src="https://github.com/user-attachments/assets/2da3d2be-591d-4b5e-ba94-8650c93ddc7c" />
 
 **user profile and account management**:
 - user email display
@@ -37,10 +35,9 @@
 ---
 
 ### 4. post composer with network selection
-<img width="1420" height="897" alt="network selection" src="https://github.com/user-attachments/assets/31e0d4c3-1181-4565-931f-72aa3d94cd33" />
+<img width="1582" height="952" alt="4" src="https://github.com/user-attachments/assets/74bbccf1-babf-49a8-a77e-ef24087046b3" />
 
 **post creation interface with platform selection**:
-- "omni post" logo in top left corner
 - toggle switches for selecting social networks (vkontakte, telegram)
 - black toggle buttons next to each platform for settings
 - large text area for writing posts ("write your post here...")
